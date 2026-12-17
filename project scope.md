@@ -1,6 +1,9 @@
 0. Design doc versioning
 
-v0.2
+| Version | Date       | Description     | Author   |
+| ------- | ---------- | --------------- | -------- |
+| v0.1    | 17-12-2026 | Initial version | Dirk Vis |
+| v0.2    | 17-12-2026 | Revision 1      | Dirk Vis |
 
 Initial design
 
