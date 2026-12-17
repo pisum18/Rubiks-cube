@@ -13,9 +13,11 @@ Project proposal for a new project on rubik's cube timing
 Deliver a simple timer application that does the following
 Stated goals are for an MVP, explicitly not the final product
 
+- CLI first
 - Accurately times rubiks cube solves at 10ms precision
   - Centisecond display
   - Store raw timing
+  - Keyboard input only
 - WCA inspection
   - Initial implementation just a 15second countdown and automatic timer start if inspection runs out
 - Stores solves in a local database
@@ -26,6 +28,7 @@ Stated goals are for an MVP, explicitly not the final product
 To be determined
 
 - Web based or desktop app
+- Roadmap
 
 Requirements
 
@@ -39,10 +42,13 @@ Revision
 
 Upcoming features beyond v1
 
+- GUI, either web based or desktop app
 - Users
 - Compatibility with other cube shapes, 2x2, 4x4 etc
 - Backup and database export functionality
 - Scramble generation
+- External timer/toggle support
+- Stats
 - Android app
 
 3.
