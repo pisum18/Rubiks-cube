@@ -1,9 +1,10 @@
 0. Design doc versioning
 
-| Version | Date       | Description     | Author   |
-| ------- | ---------- | --------------- | -------- |
-| v0.1    | 17-12-2026 | Initial version | Dirk Vis |
-| v0.2    | 17-12-2026 | Revision 1      | Dirk Vis |
+| Version | Date       | Description                               | Author   |
+| ------- | ---------- | ----------------------------------------- | -------- |
+| v0.1    | 17-12-2026 | Initial version                           | Dirk Vis |
+| v0.2    | 17-12-2026 | Revision 1                                | Dirk Vis |
+| v0.3    | 17-12-2026 | Revision 2: reword features and protocols | Dirk Vis |
 
 Initial design
 
@@ -13,45 +14,35 @@ Project proposal for a new project on rubik's cube timing
 
 2. Project goal
 
-Deliver a simple timer application that does the following
-Stated goals are for an MVP, explicitly not the final product
+Deliver a cross-platform, mobile friendly, WCA-compliant Rubik's cube timer application
 
-- CLI first
-- Accurately times rubiks cube solves at 10ms precision
-  - Centisecond display
-  - Store raw timing
-  - Keyboard input only
-- WCA inspection
-  - Initial implementation just a 15second countdown and automatic timer start if inspection runs out
-- Stores solves in a local database
-  - PostgreSQL or similar DB
-  - User, timestamp, cube type, solve time, scramble, any faults/DNFs/+2s, timer version, device,
-- Platform independent, Linux first
+3. Features
 
-To be determined
-
-- Web based or desktop app
-- Roadmap
-
-Requirements
-
-- Expandability.
-  - Work with interfaces. Adding a new timer protocol should mean just dropping in a new protocol no rewrites
-
-Revision
-
-- Research/improve timer stability, latency, precision
-- Proper WCA countdown implementation, including 8s, 12s countout, automatic +2 and DNF
-
-Upcoming features beyond v1
-
-- GUI, either web based or desktop app
-- Users
-- Compatibility with other cube shapes, 2x2, 4x4 etc
-- Backup and database export functionality
+- Interface
+  - MVP: cli
+  - Final product: web-based gui
+- Timer backend
+  - MVP: keyboard only, hold - release - start
+  - Final product: touch, keyboard, external timer. Specific products compatibility to be determined. At least one common timer.
+- Database
+  - MVP: SQLite
+  - Final product: whatever is needed, tbd. Backup and export functionality, including into .csv format
+- Platform independence
+  - MVP: Linux first
+  - Final product: Windows 10/11, Linux, NOT mac, Android
 - Scramble generation
-- External timer/toggle support
-- Stats
-- Android app
+  - MVP: none
+  - Final product: WCA compliant scramble generator
+- Statistics
+  - MVP: only last solve is shown by default. Bare minimum
+  - Final product: ao5, ao12, ao100 implementation. Records list. Filter + sort tool.
+-
 
-3.
+4. Protocols
+
+- Timer precision
+  - MVP: working prototype, raw system time output, nothing advanced. Display centisecond, store raw timer values.
+  - Final product: fully tested/researched, usb debounce, whatever
+- WCA compliant
+  - MVP: 3x3 compatibility only. Non-wca compliant timer, just press, hold, release, start timer.
+  - Final product. All WCA official puzzles supported. Full wca complicant timer procedure, including 8s, 12s callouts, +2, DNFs etc.
